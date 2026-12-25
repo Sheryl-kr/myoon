@@ -21,7 +21,7 @@ p,h1,h2,h3,dl,dd,figure{margin:0}
 .g{font-family:Diphylleia,"Song Myung",serif;font-weight:400;line-height:1.38}
 .en{font-family:Diphylleia,serif}
 .in{width:var(--w);margin:auto;position:relative}
-section{padding:100px 0 110px;position:relative}
+section{padding:90px 0 90px;position:relative}
 
 /* 상단 메뉴 */
 .hd{position:fixed;z-index:20;inset:0 0 auto;height:var(--hd);display:flex;align-items:stretch;padding-left:40px;background:rgb(17 18 53/.55);border-bottom:1px solid rgb(223 227 241/.28);transition:background .3s}
@@ -58,7 +58,7 @@ section{padding:100px 0 110px;position:relative}
 @keyframes dn{to{background-position:0 160%}}
 
 /* 바탕색 전환 */
-.fx{height:clamp(220px,30vw,400px);background:linear-gradient(in oklab,var(--deep),var(--navy) 14%,#3d4390 36%,#7c87cd 58%,#bcc5ee 78%,#e0e5f8 91%,var(--paper))}
+.fx{height:clamp(120px,15vw,220px);background:linear-gradient(in oklab,var(--deep),var(--navy) 14%,#3d4390 36%,#7c87cd 58%,#bcc5ee 78%,#e0e5f8 91%,var(--paper))}
 .fx.up{background:linear-gradient(in oklab,var(--paper),#e0e5f8 9%,#bcc5ee 22%,#7c87cd 42%,#3d4390 64%,var(--navy) 86%,var(--navy))}
 .play~.fx:not(.up){background:linear-gradient(in oklab,var(--navy),#3d4390 34%,#7c87cd 57%,#bcc5ee 78%,#e0e5f8 91%,var(--paper))}
 .fx.red{background:linear-gradient(in oklab,var(--navy),var(--bg))}
@@ -71,7 +71,7 @@ section{padding:100px 0 110px;position:relative}
 /* 그룹 소개 */
 .paper{background:var(--paper);color:var(--navy);color-scheme:light}
 .about .in+.in{margin-top:180px}.about .rev{grid-template-columns:minmax(0,5fr) minmax(0,6fr)!important}
-.shot{height:680px;width:100%;object-fit:cover;object-position:50% 14%}
+.shot{background:#c5cdee;height:680px;width:100%;object-fit:cover;object-position:50% 14%}
 .about .in.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
 .h3{font-size:clamp(25px,2.65vw,38px)}.story .h3{font-size:clamp(23px,2.35vw,34px)}
 .about p{margin-top:22px}
@@ -121,7 +121,7 @@ main{transition:--bg .6s}
 .week li{padding-top:24px;position:relative;font-size:26px;line-height:1.35}
 .week li::before{content:"";position:absolute;left:0;top:-9px;width:14px;height:14px;rotate:45deg;background:var(--paper);border:2px solid var(--navy)}.week li:last-child::before{background:var(--navy)}
 .week span{display:block;font-size:17px;color:#50558a}
-.play{background:var(--navy);padding-bottom:130px}
+.play{background:var(--navy);padding-bottom:70px}
 .play .lead{text-align:center}.ld{text-align:center;color:var(--silver);margin:26px 0 72px}
 .sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
 figcaption{padding-top:20px;text-align:center;font-size:26px;line-height:1.3}
@@ -129,7 +129,7 @@ figcaption{padding-top:20px;text-align:center;font-size:26px;line-height:1.3}
 .bond .top{text-align:center}.bond .top p{margin-top:14px;color:var(--silver)}
 .cards{width:min(1480px,100vw - 80px);margin:80px auto 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
 .cards figure{transition:transform .35s}.cards figure:hover{transform:translateY(-12px)}
-.cards img{width:100%;aspect-ratio:912/1632;object-fit:cover;box-shadow:0 0 0 1px rgb(255 255 255/.75),0 18px 40px rgb(8 8 34/.5)}
+.cards img{background:#2b2f6b;width:100%;aspect-ratio:912/1632;object-fit:cover;box-shadow:0 0 0 1px rgb(255 255 255/.75),0 18px 40px rgb(8 8 34/.5)}
 
 /* 만든 사람 */
 .maker .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:80px;align-items:center}
@@ -154,7 +154,7 @@ footer .in{display:flex;gap:44px;align-items:center}footer img{width:74px}footer
 @media(max-width:1080px){.hd nav a{padding:0 16px}.hd .go{padding:0 22px;margin-left:8px}}
 @media(max-width:860px){
  :root{--hd:62px;--w:calc(100vw - 40px)}body{font-size:17px;padding-bottom:64px}
- section{padding:64px 0 68px}
+ section{padding:48px 0 52px}
  .hd{padding-left:18px}.brand{font-size:20px}.brand img{width:50px}
  #menu{display:block;width:62px;position:relative}#menu::before,#menu::after{content:"";position:absolute;left:19px;right:19px;height:1px;background:#fff;top:27px;transition:.25s}#menu::after{top:36px}
  .open #menu::before{top:31px;rotate:45deg}.open #menu::after{top:31px;rotate:-45deg}
@@ -195,7 +195,7 @@ footer .in{display:flex;gap:44px;align-items:center}footer img{width:74px}footer
 <section class="hero">
  <div class="bg"></div>
  <svg class="ring" viewBox="-500 -500 1000 1000" aria-hidden="true" id="ring"></svg>
- <img class="kv" src="img/group_cut_l.webp" srcset="img/group_cut_m.webp 1100w, img/group_cut_l.webp 1900w" sizes="(max-width:860px) 100vw, min(52vw, 100svh)" alt="무대 의상을 입은 뮨 다섯 멤버">
+ <img class="kv" fetchpriority="high" src="img/group_cut_l.webp" srcset="img/group_cut_m.webp 1100w, img/group_cut_l.webp 1900w" sizes="(max-width:860px) 100vw, min(52vw, 100svh)" alt="무대 의상을 입은 뮨 다섯 멤버">
  <div class="copy">
   <h1 class="g" aria-label="남자 아이돌 육성 게임 뮨(MYOON)"><span>남자 아이돌 육성 게임</span><b>뮨</b><em>MYOON</em></h1>
   <p class="s">한국의 미학을 담은 아이돌 그룹을,<br>매니저가 되어 육성하는 인터랙티브 게임</p>
@@ -214,7 +214,7 @@ footer .in{display:flex;gap:44px;align-items:center}footer img{width:74px}footer
   <div class="bang" id="bang"></div>
  </div>
  <div class="in two rev">
-  <img class="shot" src="img/group2.webp" alt="뮨 다섯 멤버의 얼굴" loading="lazy">
+  <img class="shot" src="img/group2.webp" alt="뮨 다섯 멤버의 얼굴">
   <div><h3 class="g h3">아이돌이 되려는 이유가<br>모두 다른 다섯 명</h3>
    <p class="j">너무 눈에 띈다는 이유로 데뷔조에서 탈락한 센터, 만년 2등이던 메인 댄서, 심심풀이로 연습생이 된 막내, 연예계를 떠났던 아역 스타, 가업인 국악을 거부한 메인 보컬.</p>
    <p class="j">청람 엔터테인먼트에서 만난 다섯 명은 성격도, 바라는 것도 전부 다릅니다. 서로 부딪히고 성장하며 하나의 그룹이 되어 가는 과정이 뮨의 이야기입니다.</p></div>
@@ -225,7 +225,7 @@ footer .in{display:flex;gap:44px;align-items:center}footer img{width:74px}footer
 <section class="story" id="story">
  <div class="tt" data-t="STORY|스토리"></div>
  <div class="in two">
-  <div class="pair"><img class="ph" src="img/g_vn.webp" alt="스토리 대화 화면" loading="lazy"><img class="ph" src="img/g_story.webp" alt="스토리 선택지 화면" loading="lazy"></div>
+  <div class="pair"><img class="ph" src="img/g_vn.webp" alt="스토리 대화 화면"><img class="ph" src="img/g_story.webp" alt="스토리 선택지 화면"></div>
   <div><h3 class="g h3">아이돌을 믿지 못하게 된 당신이<br>뮨의 매니저가 되었다</h3>
    <p class="j">과거 탑 아이돌의 열성 팬이었지만, 변해 버린 아이돌 때문에 아이돌을 믿지 못하게 된 당신. 청람 엔터테인먼트에 입사해 데뷔를 앞둔 다섯 멤버를 만납니다.</p>
    <p class="j">저마다의 목표로 모인 다섯 멤버와 초보 매니저가 연예계 최고의 아이돌이 되기 위해 나아가는 이야기. 스토리 중간마다 나오는 선택지로 직접 대답하며 진행합니다.</p></div>
@@ -307,7 +307,7 @@ const line=m=>`url(img/line_${m.id}.webp)`;
 // 섹션 제목 위에는 로고의 기와 지붕 선을 얹는다
 for(const t of qa('.tt')){const[a,b]=t.dataset.t.split('|');t.innerHTML=`<svg viewBox="0 0 112 32" aria-hidden="true"><path d="M2 25C28 27 46 18 56 3C66 18 84 27 110 25M14 29.500C34 30 48 23 56 12C64 23 78 30 98 29.500"/></svg><h2>${a}</h2><span>${b}</span>`}
 $('ring').innerHTML=[486,474,390,250,240].map(r=>`<circle r="${r}"/>`).join('')+Array.from({length:60},(_,i)=>`<path d="M0 -474V${i%15?-456:-390}" transform="rotate(${i*6})"/>`).join('')+Array.from({length:8},(_,i)=>`<path d="M0 -390L98 -250L0 -110L-98 -250Z" transform="rotate(${i*45})"/>`).join('');
-$('bang').innerHTML=[-1,3,-1,1,4,2,-1,0,-1].map(i=>{if(i<0)return'<div></div>';const m=M[i];return`<button data-i="${i}" style="--b:${m.bg};--m:${line(m)}"><i></i><span>${m.n}</span></button>`}).join('');
+$('bang').innerHTML=[-1,3,-1,1,4,2,-1,0,-1].map(i=>{if(i<0)return'<div></div>';const m=M[i];return`<button data-i="${i}" style="--b:${m.bg};--m:url(img/line_${m.id}_s.webp)"><i></i><span>${m.n}</span></button>`}).join('');
 $('tabs').innerHTML=M.map((m,i)=>`<button role="tab" data-i="${i}" style="--tb:${m.bg}"><img src="img/${m.id}_bust.webp" alt=""><span>${m.n}<span class="en" style="position:static">${m.en}</span></span></button>`).join('');
 function show(i){
  const m=M[i],s=document.querySelector('main').style;
@@ -358,4 +358,10 @@ $('form').onsubmit=async e=>{
  b.disabled=false;
 };
 show(0);onScroll();
+// 첫 화면이 뜨면 아래쪽 그림과 다른 멤버 그림을 미리 받아 둠
+addEventListener('load',()=>{
+ for(const i of qa('img[loading=lazy]'))i.loading='eager';
+ for(const m of M.slice(1))for(const k of ['cut','sr'])new Image().src=`img/${m.id}_${k}.webp`;
+ for(const m of M.slice(1))new Image().src=`img/line_${m.id}.webp`;
+});
 }</script></body></html>
